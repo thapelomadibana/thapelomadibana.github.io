@@ -72,7 +72,7 @@
   .topline b { color: var(--sun); font-weight: 700; }
 
   /* hero */
-  .hero { display: flex; flex-direction: column; overflow-x: clip; }
+  .hero { display: flex; flex-direction: column; overflow-x: clip; --ns: min(calc((100vw - 32px) / 4.05), 132px); }
   .portrait {
     position: relative; margin: 0;
     aspect-ratio: 1 / 1; max-width: 100%; overflow: hidden;
@@ -93,9 +93,9 @@
   }
   .name {
     position: relative; z-index: 1;
-    margin: calc(-0.62 * min(24.5vw, 138px)) 0 0;
+    margin: calc(-0.62 * var(--ns)) 0 0;
     font-family: var(--poster); font-weight: 900; text-transform: uppercase;
-    font-size: min(24.5vw, 138px); line-height: .82; letter-spacing: -.005em;
+    font-size: var(--ns); line-height: .82; letter-spacing: -.005em;
   }
   .name span { display: block; }
   .name .first { color: var(--cream); animation: rise 1.1s cubic-bezier(.2,.8,.2,1) both; }
